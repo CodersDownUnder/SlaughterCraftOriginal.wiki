@@ -1,4 +1,4 @@
-
+**SlaughterCraft Wiki**
 * [**SlaughterCraft Home**](https://github.com/CodersDownUnder/SlaughterCraft/wiki)
 * [**SlaughterCraft Getting Started**](https://github.com/CodersDownUnder/SlaughterCraft/wiki/SlaughterCraft-Getting-Started)
 * [**SlaughterCraft Blocks**](https://github.com/CodersDownUnder/SlaughterCraft/wiki/SlaughterCraft-Blocks)
