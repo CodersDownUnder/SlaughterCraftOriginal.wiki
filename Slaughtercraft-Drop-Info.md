@@ -10,7 +10,7 @@
 | Mule Carcass | Mule Meat x 1 to 5  Leather x 1 to 3 | Mule Meat x 1 to 3  Leather x 1 | Mule Meat x 1 |
 | Pig Carcass | Pig Belly x 1 to 4  Pig Leg x 1 to 4 Pig Should x 1 to 4 Pig Rump x 1 to 4  (If Add Default Drops is true) Pork Chop x 1 to 4| Pig Belly x 1 to 2  Pig Leg x 1 to 2 (If Add Default Drops is true) Pork Chop x 1 to 2 | Pig Leg x 2 (If Add Default Drops is true) Pork Chop x 1 |
 | Sheep Carcass | Mutton Belly x 1 to 4  Mutton Leg x 1 to 4 Mutton Should x 1 to 4 Mutton Rump x 1 to 4  (If Add Default Drops is true) Mutton x 1 to 4| Mutton Belly x 1 to 2  Mutton Leg x 1 to 2 (If Add Default Drops is true) Mutton x 1 to 2 | Mutton Leg x 2, Mutton Shoulder x 1 (If Add Default Drops is true) Mutton x 1 |
-| Slime Carcass |  |  |  |
+| Slime Carcass | Slime Ball x 0 to 2 Slime Skull x 1 | Slime Ball x 0 to 1 Slime Skull x 1 | Slime Ball x 1|
 | Squid Carcass |  |  |  |
 | Villager Carcass |  |  |  |
 | Vindicator Carcass |  |  |  |
