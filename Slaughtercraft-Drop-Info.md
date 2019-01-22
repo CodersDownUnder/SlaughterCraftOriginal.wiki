@@ -1,4 +1,3 @@
-
 # Non Chance Based Drops
 
 |  |Butchers Knife (Steel)|Butchers Knife (Flint)|Butchers Knife (Stone)|
