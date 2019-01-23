@@ -21,5 +21,5 @@
 | Villager Carcass | Emerald, Carrot, Apple | Carrot, Apple | Apple |
 | Vindicator Carcass | Iron Axe, Emerald, Apple | Iron Axe, Emerald | Iron Axe |
 | Zombie Carcass | Rotten Flesh, Iron Ingot, Potato, Carrot | Rotten Flesh, Carrot | Rotten Flesh |
-| Zombie Pigman Carcass |  |  |  |
-| Zombie Villager Carcass |  |  |  |
+| Zombie Pigman Carcass | Rotten Flesh, Gold Nugget, Gold Ingot, Golden Sword | Rotten Flesh, Gold Nugget, Gold Ingot | Rotten Flesh, Gold Nugget |
+| Zombie Villager Carcass | Rotten Flesh, Iron Ingot, Potato, Carrot | Rotten Flesh, Carrot | Rotten Flesh |
